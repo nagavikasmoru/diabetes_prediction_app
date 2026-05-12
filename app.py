@@ -3,7 +3,8 @@ import pickle
 import numpy as np
 
 # Load model
-model = pickle.load(open('diabetes_model.pkl', 'rb'))
+import os
+model = pickle.load(open(os.path.join(os.path.dirname(__file__), 'diabetes_model.pkl'), 'rb'))
 
 st.title("🩺 Diabetes Prediction App")
 st.write("Enter patient details below to predict diabetes risk.")
